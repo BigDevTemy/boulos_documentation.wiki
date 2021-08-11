@@ -11,6 +11,7 @@ The Store Entrance Modules Contains the following Fields
 5. **Status:** This will check the database and indicate if the barcode you have entered has already been scanned to the store before. This is done to avoid double entry of a product and data redundancy.
 6. **Product:** This is the name of the product that correlate with the barcode you entered in the barcode field.
 7. **Weight:** This is the weight of the product which is being scanned.
+8. **View Entries:** This is a link in which when clicked would enable the user to view the list of product in the store.
 
 
 
