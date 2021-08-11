@@ -1,5 +1,6 @@
+# Store Entrance
 This is where all the products which has been exited from the factory will be scanned to.
-MORE EXPLANATION
+## MORE EXPLANATION
 After a product has been produced from the factory, it has to be moved or exited from the factory  to the store. This module (STORE ENTRANCE) is created to track the number of the products that are entering the store.
 
 The Store Entrance Modules Contains the following Fields
